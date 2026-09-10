@@ -1,0 +1,23 @@
+# runtime
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+python-multipart==0.0.32
+pydantic==2.13.5
+pydantic-settings==2.15.0
+email-validator==2.3.0
+sqlalchemy==2.0.52
+alembic==1.19.2
+psycopg[binary]==3.3.5
+argon2-cffi==25.1.0
+PyJWT==2.13.0
+slowapi==0.1.10
+filetype==1.2.0
+openpyxl==3.1.5
+# ported OCR pipeline
+pillow==12.3.0
+numpy==2.5.3
+pytesseract==0.3.13
+PyMuPDF==1.28.2
+# dev/test
+pytest==9.1.1
+httpx==0.28.1
